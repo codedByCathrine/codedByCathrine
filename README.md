@@ -1,6 +1,6 @@
  Hi there 👋
 
-My name is Cathrine and i am a a web development student passionate about creating clean, modern, and responsive websites.
+My name is Cathrine and i am web development student passionate about creating clean, modern, and responsive websites.
 
 - 🔭 I’m currently working on a website for a small mechanical business
 - 🌱 I’m currently learning python and C++
